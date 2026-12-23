@@ -3,8 +3,6 @@
 Üretim sahasındaki **izin takibi, arıza kaydı ve vardiya devir teslimini** tek ekranda
 toplayan Streamlit uygulaması. Portföy projesidir; tüm personel ve kayıtlar sentetiktir.
 
-**Canlı demo:** `https://<uygulama-adi>.streamlit.app` (yayından sonra güncelleyin)
-
 <!-- Ekran görüntülerini docs/ klasörüne koyup bu yorum satırlarını açın:
 ![Özet Panel](docs/ozet.png)
 ![Devir Teslim](docs/devir.png)
